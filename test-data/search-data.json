@@ -1,0 +1,107 @@
+[
+    {
+        "id": "TC_AUTO_001",
+        "name": "Search partial Movie Name",
+        "search": "Mini",
+        "expected": "Mini",
+        "type": "movie"
+    },
+    {
+        "id": "TC_003",
+        "name": "Seach Customer Name",
+        "search": "yyyy",
+        "expected": "yyyy",
+        "type": "customer"
+    },
+    {
+        "id": "TC_004",
+        "name": "Seach ZZZ_NOT_EXIST",
+        "search": "ZZZ_NOT_EXIST",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_005",
+        "name": "Seach bookingid",
+        "search": "40",
+        "expected": "40",
+        "type": "bookingid"
+    },
+    {
+        "id": "TC_006",
+        "name": "Seach bookingid",
+        "search": "999999",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_007",
+        "name": "Search Movie Name",
+        "search": "Ant-Man and The Wasp : Quantumania",
+        "expected": "Ant-Man",
+        "type": "movie"
+    },
+    {
+        "id": "TC_008",
+        "name": "Search Movie Name not found",
+        "search": "ZZZ_NOT_EXIST",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_016",
+        "name": "Search keyword not found",
+        "search": "ZZZ_NOT_EXIST",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_009",
+        "name": "Search Booking Date",
+        "search": "2026-11-21 13:31:22",
+        "expected": "2026-11-21 13:31:22",
+        "type": "bookingDate"
+    },
+    {
+        "id": "TC_010",
+        "name": "Search Booking Date invalid format",
+        "search": "10/08/2026",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_011",
+        "name": "Search Booking Date not found",
+        "search": "2000-01-01 00:00:00",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_013",
+        "name": "Search Show Date invalid format",
+        "search": "11-08-2026",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_014",
+        "name": "Search Show Date not found",
+        "search": "2000-01-01 00:00:00",
+        "expected": "No data displayed ! Please check again !",
+        "type": "noData"
+    },
+    {
+        "id": "TC_012",
+        "name": "Search Show Date",
+        "search": "2026-11-21 14:29:00",
+        "expected": "2026-11-21 14:29:00",
+        "type": "showDate"
+    },
+    {
+        "id": "TC_015",
+        "name": "Search with empty keyword",
+        "search": "",
+        "expected": "defaultList",
+        "type": "empty"
+    }
+]
